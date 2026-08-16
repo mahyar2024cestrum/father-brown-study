@@ -1,7 +1,7 @@
 # Father Brown's Study
 
 A retrieval-augmented chat application over G. K. Chesterton's *The Wisdom of Father Brown*.
-It answers in the voice of a courteous, gently ironic Edwardian clergyman-detective — and,
+It answers in the voice of a courteous, gently ironic Edwardian clergyman-detective  and,
 more to the point, it handles the three things that usually break a RAG system: retrieval
 that returns the wrong passage, a conversation that falls out of the context window, and a
 system prompt that leaks.
@@ -18,7 +18,7 @@ Three tools sit behind one conversational interface. The model decides which to 
 Retrieval over a file-backed ChromaDB store holding 460 embedded chunks of the book.
 An optional keyword applies a lexical `$contains` filter first; the query embedding then
 ranks whatever survives. Separating lexical filtering from semantic ranking into two
-explicit stages makes the results easy to reason about — you can always tell which stage
+explicit stages makes the results easy to reason about  you can always tell which stage
 produced a bad answer.
 
 **Deterministic analytics** (`service_analytics.py`)
